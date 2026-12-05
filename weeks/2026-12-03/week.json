@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-03",
+ "since": "2026-12-03",
+ "rows": [
+  {
+   "ticker": "MSFT",
+   "as_of": "2026-12-03",
+   "word": "strong_buy",
+   "zh": {
+    "word": "强烈买入",
+    "trend": "向上（中，3 年）",
+    "today": "买 90%",
+    "buy": "$455–470（90%） · $430–445（10%，到 2027-01-28 没碰到也买）",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Strong buy",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 90%",
+    "buy": "$455–470 (90%) · $430–445 (10%, bought anyway if not reached by 2027-01-28)",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "CRM",
+   "as_of": "2026-12-03",
+   "word": "strong_buy",
+   "zh": {
+    "word": "强烈买入",
+    "trend": "向上（中，3 年）",
+    "today": "买 75%",
+    "buy": "$174–186（75%） · $160–168（25%，到 2027-02-26 没碰到也买）",
+    "sell": "$245–260（25%） · $275–295（25%）",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Strong buy",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 75%",
+    "buy": "$174–186 (75%) · $160–168 (25%, bought anyway if not reached by 2027-02-26)",
+    "sell": "$245–260 (25%) · $275–295 (25%)",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "NFLX",
+   "as_of": "2026-12-03",
+   "word": "strong_buy",
+   "zh": {
+    "word": "强烈买入",
+    "trend": "向上（中，3 年）",
+    "today": "买 55%",
+    "buy": "$61–62.2（25%） · $59–60.5（30%） · $51.5–58.9（25%，2027-01-20 起生效，到 2027-01-22 没碰到也买） · $47.5–51（20%）",
+    "sell": "$88–95",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Strong buy",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 55%",
+    "buy": "$61–62.2 (25%) · $59–60.5 (30%) · $51.5–58.9 (25%, in force from 2027-01-20, bought anyway if not reached by 2027-01-22) · $47.5–51 (20%)",
+    "sell": "$88–95",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "SOFI",
+   "as_of": "2026-12-03",
+   "word": "strong_buy",
+   "zh": {
+    "word": "强烈买入",
+    "trend": "向上（中，3 年）",
+    "today": "买 55%",
+    "buy": "$13–13.6（55%） · $11.2–11.9（20%） · $10–10.7（15%）",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Strong buy",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 55%",
+    "buy": "$13–13.6 (55%) · $11.2–11.9 (20%) · $10–10.7 (15%)",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "AMD",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "买 25%",
+    "buy": "$480–495（25%） · $420–440（30%） · $380–400（25%） · $330–350（20%）",
+    "sell": "$680–740",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 25%",
+    "buy": "$480–495 (25%) · $420–440 (30%) · $380–400 (25%) · $330–350 (20%)",
+    "sell": "$680–740",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "WDC",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "不买",
+    "buy": "$285–300（30%） · $250–265（35%） · $215–235（35%）",
+    "sell": "$380–400（15%） · $600–640（25%）",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "$285–300 (30%) · $250–265 (35%) · $215–235 (35%)",
+    "sell": "$380–400 (15%) · $600–640 (25%)",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "VST",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "买 50%",
+    "buy": "$129–134（50%） · $119–124（25%，到 2026-12-18 没碰到也买） · $110–115（25%，到 2027-01-21 没碰到也买）",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 50%",
+    "buy": "$129–134 (50%) · $119–124 (25%, bought anyway if not reached by 2026-12-18) · $110–115 (25%, bought anyway if not reached by 2027-01-21)",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "PLTR",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "买 50%",
+    "buy": "$176–184（50%） · $155–163（25%，到 2026-12-18 没碰到也买）",
+    "sell": "$240–255",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 50%",
+    "buy": "$176–184 (50%) · $155–163 (25%, bought anyway if not reached by 2026-12-18)",
+    "sell": "$240–255",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "AVGO",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "买 40%",
+    "buy": "$336–350（40%） · $305–330（30%，2026-12-10 起生效，到 2027-01-15 没碰到也买） · $268–295（30%，到 2027-03-15 没碰到也买）",
+    "sell": "$405–425（20%） · $450–480（20%）",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 40%",
+    "buy": "$336–350 (40%) · $305–330 (30%, in force from 2026-12-10, bought anyway if not reached by 2027-01-15) · $268–295 (30%, bought anyway if not reached by 2027-03-15)",
+    "sell": "$405–425 (20%) · $450–480 (20%)",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "AMZN",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "买 85%",
+    "buy": "$250–262（85%） · $224–232（15%，到 2027-02-19 没碰到也买）",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 85%",
+    "buy": "$250–262 (85%) · $224–232 (15%, bought anyway if not reached by 2027-02-19)",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "MU",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "买 35%",
+    "buy": "$745–775（35%） · $620–665（35%） · $530–575（30%）",
+    "sell": "$900–1000",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 35%",
+    "buy": "$745–775 (35%) · $620–665 (35%) · $530–575 (30%)",
+    "sell": "$900–1000",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "ORCL",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "买 50%",
+    "buy": "$110–116（50%） · $100–106（30%） · $88–94（10%）",
+    "sell": "$160–170（25%） · $180–190（25%）",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 50%",
+    "buy": "$110–116 (50%) · $100–106 (30%) · $88–94 (10%)",
+    "sell": "$160–170 (25%) · $180–190 (25%)",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "UNH",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "买 70%",
+    "buy": "$352–366（70%） · $314–326（15%） · 15% 在 2027-02-12 按当天开盘价买",
+    "sell": "$495–515（25%） · $530–550（25%）",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 70%",
+    "buy": "$352–366 (70%) · $314–326 (15%) · 15% bought at the open on 2027-02-12",
+    "sell": "$495–515 (25%) · $530–550 (25%)",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "META",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "不买",
+    "buy": "$605–625（40%） · $520–545（30%） · 30% 在 2027-01-28 按当天开盘价买",
+    "sell": "$780–810（25%） · $860–890（25%）",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "$605–625 (40%) · $520–545 (30%) · 30% bought at that day's opening price on 2027-01-28",
+    "sell": "$780–810 (25%) · $860–890 (25%)",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "GOOGL",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "不买",
+    "buy": "$266–280（50%） · $250–262（25%） · $232–245（25%）",
+    "sell": "$345–360（25%） · $380–395（25%）",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "$266–280 (50%) · $250–262 (25%) · $232–245 (25%)",
+    "sell": "$345–360 (25%) · $380–395 (25%)",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "COST",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（强，3 年）",
+    "today": "买 40%",
+    "buy": "$1085–1100（40%） · $1035–1050（35%，到 2026-12-14 没碰到也买） · $975–995（25%，到 2027-03-08 没碰到也买）",
+    "sell": "$1240–1270",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (strong, 3 years)",
+    "today": "Buy 40%",
+    "buy": "$1085–1100 (40%) · $1035–1050 (35%, bought anyway if not reached by 2026-12-14) · $975–995 (25%, bought anyway if not reached by 2027-03-08)",
+    "sell": "$1240–1270",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "MCD",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "不买",
+    "buy": "$272–278（35%） · $255–261（30%） · $238–246（35%，到 2027-02-26 没碰到也买）",
+    "sell": "$290–296（30%） · $306–314（30%）",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "$272–278 (35%) · $255–261 (30%) · $238–246 (35%, bought anyway if not reached by 2027-02-26)",
+    "sell": "$290–296 (30%) · $306–314 (30%)",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "CRWV",
+   "as_of": "2026-12-03",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "买 100%",
+    "buy": "$50–58",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 100%",
+    "buy": "$50–58",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "INTC",
+   "as_of": "2026-12-03",
+   "word": "wait",
+   "zh": {
+    "word": "等待",
+    "trend": "向上（中，3 年）",
+    "today": "不买",
+    "buy": "$54–57（50%） · $47–50（30%）",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Wait",
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "$54–57 (50%) · $47–50 (30%)",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "COIN",
+   "as_of": "2026-12-03",
+   "word": "wait",
+   "zh": {
+    "word": "等待",
+    "trend": "持平（弱，3 年）",
+    "today": "不买",
+    "buy": "$82–89（50%） · $66–74（25%）",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Wait",
+    "trend": "Flat (weak, 3 years)",
+    "today": "No buy",
+    "buy": "$82–89 (50%) · $66–74 (25%)",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "HOOD",
+   "as_of": "2026-12-03",
+   "word": "wait",
+   "zh": {
+    "word": "等待",
+    "trend": "向上（中，3 年）",
+    "today": "不买",
+    "buy": "$67.5–80（40%） · $63–67（30%） · $55–59（30%）",
+    "sell": "$96–100（25%） · $108–114（25%）",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Wait",
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "$67.5–80 (40%) · $63–67 (30%) · $55–59 (30%)",
+    "sell": "$96–100 (25%) · $108–114 (25%)",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "TSLA",
+   "as_of": "2026-12-03",
+   "word": "wait",
+   "zh": {
+    "word": "等待",
+    "trend": "向上（弱，3 年）",
+    "today": "不买",
+    "buy": "$335–350（30%） · $290–315（35%）",
+    "sell": "$445–480（30%） · $481–540（30%）",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Wait",
+    "trend": "Up (weak, 3 years)",
+    "today": "No buy",
+    "buy": "$335–350 (30%) · $290–315 (35%)",
+    "sell": "$445–480 (30%) · $481–540 (30%)",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "KO",
+   "as_of": "2026-12-03",
+   "word": "wait",
+   "zh": {
+    "word": "等待",
+    "trend": "向上（中，3 年）",
+    "today": "不买",
+    "buy": "$92–93.5（40%） · $89–91（30%）",
+    "sell": "$110–114",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Wait",
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "$92–93.5 (40%) · $89–91 (30%)",
+    "sell": "$110–114",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "ANT",
+   "as_of": "2026-12-03",
+   "word": "consider_reducing",
+   "zh": {
+    "word": "减仓",
+    "trend": "向上（中，3 年）",
+    "today": "不买，卖 70%",
+    "buy": "$84–90",
+    "sell": "$115–125（70%） · $140–155（30%）",
+    "disclosure": "写这些分析的模型 Claude 是这家公司开发的，存在利益冲突。分析只引用公开文件和数据，请当作一方的看法，自己核对。"
+   },
+   "en": {
+    "word": "Reduce",
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy, sell 70%",
+    "buy": "$84–90",
+    "sell": "$115–125 (70%) · $140–155 (30%)",
+    "disclosure": "Claude, the model that writes these analyses, is developed by this company: a conflict of interest. The analysis cites only public filings and data; read it as one party's view and check it yourself."
+   }
+  }
+ ]
+}
