@@ -5,7 +5,7 @@
 **An AI equity research assistant for individual investors**
 
 Is this a business worth owning for years? Is today's price low enough to buy?<br>
-One report per company, published every week, dated and never edited.
+One report per company, published weekly/bi-weekly, dated and never edited.
 
 [Vision](#vision-and-goals) · [This week](#this-weeks-calls) · [How it works](#how-it-works) · [Strengths and weaknesses](#strengths-and-weaknesses) · [Past weeks](weeks/) · [中文](README.zh.md)
 
