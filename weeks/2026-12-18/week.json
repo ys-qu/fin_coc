@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-18",
+ "since": "2026-12-18",
+ "rows": [
+  {
+   "ticker": "MSFT",
+   "as_of": "2026-12-18",
+   "word": "strong_buy",
+   "zh": {
+    "word": "强烈买入",
+    "trend": "向上（中，3 年）",
+    "today": "买 80%",
+    "buy": "$440–462（80%） · $410–428（20%，到 2027-01-28 没碰到也买）",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Strong buy",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 80%",
+    "buy": "$440–462 (80%) · $410–428 (20%, bought anyway if not reached by 2027-01-28)",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "NVDA",
+   "as_of": "2026-12-18",
+   "word": "strong_buy",
+   "zh": {
+    "word": "强烈买入",
+    "trend": "向上（中，3 年）",
+    "today": "买 60%",
+    "buy": "$138–143（60%） · $120–126（25%，到 2027-02-26 没碰到也买） · $106–112（15%，到 2027-02-26 没碰到也买）",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Strong buy",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 60%",
+    "buy": "$138–143 (60%) · $120–126 (25%, bought anyway if not reached by 2027-02-26) · $106–112 (15%, bought anyway if not reached by 2027-02-26)",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "AMD",
+   "as_of": "2026-12-18",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "买 25%",
+    "buy": "$495–515（25%） · $440–460（30%） · $395–415（25%） · $360–380（20%）",
+    "sell": "$680–740",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 25%",
+    "buy": "$495–515 (25%) · $440–460 (30%) · $395–415 (25%) · $360–380 (20%)",
+    "sell": "$680–740",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "AVGO",
+   "as_of": "2026-12-18",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "买 35%",
+    "buy": "$375–395（35%） · $340–358（35%，到 2027-02-12 没碰到也买） · $300–322（30%，到 2027-03-15 没碰到也买）",
+    "sell": "$440–460（20%） · $490–520（20%）",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 35%",
+    "buy": "$375–395 (35%) · $340–358 (35%, bought anyway if not reached by 2027-02-12) · $300–322 (30%, bought anyway if not reached by 2027-03-15)",
+    "sell": "$440–460 (20%) · $490–520 (20%)",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "LLY",
+   "as_of": "2026-12-18",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（强，3 年）",
+    "today": "买 100%",
+    "buy": "$1250–1350",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (strong, 3 years)",
+    "today": "Buy 100%",
+    "buy": "$1250–1350",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "MU",
+   "as_of": "2026-12-18",
+   "word": "hold",
+   "zh": {
+    "word": "持有",
+    "trend": "向上（中，3 年）",
+    "today": "买 35%",
+    "buy": "$765–810（35%） · $620–665（35%） · $530–575（30%）",
+    "sell": "$1050–1150",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Hold",
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy 35%",
+    "buy": "$765–810 (35%) · $620–665 (35%) · $530–575 (30%)",
+    "sell": "$1050–1150",
+    "disclosure": null
+   }
+  }
+ ]
+}

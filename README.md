@@ -56,6 +56,17 @@ Where each one stands today is under [Strengths and weaknesses](#strengths-and-w
 ## This week's calls
 
 <!-- latest-week:start -->
+**Batch of 2026-12-18** · 6 companies · 🟢 Strong buy 2 · 🔵 Hold 4
+
+| Company | Verdict | Long-term trend | Today (new money) | Buy ladder | Sell ladder (holders) |
+| --- | --- | --- | --- | --- | --- |
+| [MSFT](weeks/2026-12-18/reports/MSFT.md) | 🟢 Strong buy | Up (moderate, 3 years) | Buy 80% | $440–462 (80%) · $410–428 (20%, bought anyway if not reached by 2027-01-28) | None |
+| [NVDA](weeks/2026-12-18/reports/NVDA.md) | 🟢 Strong buy | Up (moderate, 3 years) | Buy 60% | $138–143 (60%) · $120–126 (25%, bought anyway if not reached by 2027-02-26) · $106–112 (15%, bought anyway if not reached by 2027-02-26) | None |
+| [AMD](weeks/2026-12-18/reports/AMD.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 25% | $495–515 (25%) · $440–460 (30%) · $395–415 (25%) · $360–380 (20%) | $680–740 |
+| [AVGO](weeks/2026-12-18/reports/AVGO.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 35% | $375–395 (35%) · $340–358 (35%, bought anyway if not reached by 2027-02-12) · $300–322 (30%, bought anyway if not reached by 2027-03-15) | $440–460 (20%) · $490–520 (20%) |
+| [LLY](weeks/2026-12-18/reports/LLY.md) | 🔵 Hold | Up (strong, 3 years) | Buy 100% | $1250–1350 | None |
+| [MU](weeks/2026-12-18/reports/MU.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 35% | $765–810 (35%) · $620–665 (35%) · $530–575 (30%) | $1050–1150 |
+
 **Batch of 2026-12-17** · 35 companies · 🟢 Strong buy 4 · 🔵 Hold 25 · 🟡 Wait 4 · 🔴 Reduce 2
 
 | Company | Verdict | Long-term trend | Today (new money) | Buy ladder | Sell ladder (holders) |
@@ -211,30 +222,30 @@ sizes — come from data. The Python side makes no model calls.
 redefined in November 2026.
 
 <!-- record:start -->
-As the [2026-12-17 batch page](weeks/2026-12-17/batch.zh.txt) (Chinese) states it:
+As the [2026-12-18 batch page](weeks/2026-12-18/batch.zh.txt) (Chinese) states it:
 
-Every call since 2026-10-15 (for one company on one day, the last submitted), from the close on the day it was priced to the close on 2026-12-17: the stock's total return less the S&P 500 fund's (SPY) over the same days. SPY itself returned -6.8% from 2026-10-15 to 2026-12-17.
+Every call since 2026-10-15 (for one company on one day, the last submitted), from the close on the day it was priced to the close on 2026-12-18: the stock's total return less the S&P 500 fund's (SPY) over the same days. SPY itself returned -5.8% from 2026-10-15 to 2026-12-18.
 
 Submitted under the current meanings (the long-term trend written first):
 
 | Verdict | Calls (companies) | Beat SPY | Median against SPY, points |
 | --- | --- | --- | --- |
-| Strong buy | 15 (7) | 5 | -3.3 |
-| Hold | 119 (37) | 69 | +2.1 |
-| Wait | 20 (8) | 6 | -3.0 |
-| Reduce | 3 (2) | 1 | -17.4 |
+| Strong buy | 19 (8) | 9 | -1.0 |
+| Hold | 144 (37) | 85 | +1.2 |
+| Wait | 24 (8) | 8 | -2.0 |
+| Reduce | 5 (2) | 2 | -0.3 |
 
 All meanings together:
 
 | Verdict | Calls (companies) | Beat SPY | Median against SPY, points |
 | --- | --- | --- | --- |
-| Strong buy | 25 (9) | 13 | +1.5 |
-| Buy (old word) | 45 (18) | 28 | +5.7 |
-| Hold | 205 (40) | 116 | +1.8 |
-| Wait | 24 (10) | 8 | -3.0 |
-| Reduce | 10 (3) | 1 | -33.9 |
+| Strong buy | 29 (10) | 12 | -1.0 |
+| Buy (old word) | 45 (18) | 28 | +6.6 |
+| Hold | 230 (40) | 135 | +1.6 |
+| Wait | 28 (10) | 10 | -2.0 |
+| Reduce | 12 (3) | 2 | -30.9 |
 
-"Wait" and "Reduce" say not to buy now, or to sell: they were right when the stock did not beat SPY. The window is still short (44 trading days at most), and several calls on one company count as several.
+"Wait" and "Reduce" say not to buy now, or to sell: they were right when the stock did not beat SPY. The window is still short (45 trading days at most), and several calls on one company count as several.
 <!-- record:end -->
 
 **Blind tests on past dates** — anchored after the model's knowledge cutoff, using only what was available then:
