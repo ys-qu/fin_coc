@@ -56,34 +56,45 @@ Where each one stands today is under [Strengths and weaknesses](#strengths-and-w
 ## This week's calls
 
 <!-- latest-week:start -->
-**Batch of 2026-12-03** · 24 companies · 🟢 Strong buy 4 · 🔵 Hold 14 · 🟡 Wait 5 · 🔴 Reduce 1
+**Batch of 2026-12-17** · 35 companies · 🟢 Strong buy 4 · 🔵 Hold 25 · 🟡 Wait 4 · 🔴 Reduce 2
 
 | Company | Verdict | Long-term trend | Today (new money) | Buy ladder | Sell ladder (holders) |
 | --- | --- | --- | --- | --- | --- |
-| [MSFT](weeks/2026-12-03/reports/MSFT.md) | 🟢 Strong buy | Up (moderate, 3 years) | Buy 90% | $455–470 (90%) · $430–445 (10%, bought anyway if not reached by 2027-01-28) | None |
-| [CRM](weeks/2026-12-03/reports/CRM.md) | 🟢 Strong buy | Up (moderate, 3 years) | Buy 75% | $174–186 (75%) · $160–168 (25%, bought anyway if not reached by 2027-02-26) | $245–260 (25%) · $275–295 (25%) |
-| [NFLX](weeks/2026-12-03/reports/NFLX.md) | 🟢 Strong buy | Up (moderate, 3 years) | Buy 55% | $61–62.2 (25%) · $59–60.5 (30%) · $51.5–58.9 (25%, in force from 2027-01-20, bought anyway if not reached by 2027-01-22) · $47.5–51 (20%) | $88–95 |
-| [SOFI](weeks/2026-12-03/reports/SOFI.md) | 🟢 Strong buy | Up (moderate, 3 years) | Buy 55% | $13–13.6 (55%) · $11.2–11.9 (20%) · $10–10.7 (15%) | None |
-| [AMD](weeks/2026-12-03/reports/AMD.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 25% | $480–495 (25%) · $420–440 (30%) · $380–400 (25%) · $330–350 (20%) | $680–740 |
-| [WDC](weeks/2026-12-03/reports/WDC.md) | 🔵 Hold | Up (moderate, 3 years) | No buy | $285–300 (30%) · $250–265 (35%) · $215–235 (35%) | $380–400 (15%) · $600–640 (25%) |
-| [VST](weeks/2026-12-03/reports/VST.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 50% | $129–134 (50%) · $119–124 (25%, bought anyway if not reached by 2026-12-18) · $110–115 (25%, bought anyway if not reached by 2027-01-21) | None |
-| [PLTR](weeks/2026-12-03/reports/PLTR.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 50% | $176–184 (50%) · $155–163 (25%, bought anyway if not reached by 2026-12-18) | $240–255 |
-| [AVGO](weeks/2026-12-03/reports/AVGO.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 40% | $336–350 (40%) · $305–330 (30%, in force from 2026-12-10, bought anyway if not reached by 2027-01-15) · $268–295 (30%, bought anyway if not reached by 2027-03-15) | $405–425 (20%) · $450–480 (20%) |
-| [AMZN](weeks/2026-12-03/reports/AMZN.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 85% | $250–262 (85%) · $224–232 (15%, bought anyway if not reached by 2027-02-19) | None |
-| [MU](weeks/2026-12-03/reports/MU.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 35% | $745–775 (35%) · $620–665 (35%) · $530–575 (30%) | $900–1000 |
-| [ORCL](weeks/2026-12-03/reports/ORCL.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 50% | $110–116 (50%) · $100–106 (30%) · $88–94 (10%) | $160–170 (25%) · $180–190 (25%) |
-| [UNH](weeks/2026-12-03/reports/UNH.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 70% | $352–366 (70%) · $314–326 (15%) · 15% bought at the open on 2027-02-12 | $495–515 (25%) · $530–550 (25%) |
-| [META](weeks/2026-12-03/reports/META.md) | 🔵 Hold | Up (moderate, 3 years) | No buy | $605–625 (40%) · $520–545 (30%) · 30% bought at that day's opening price on 2027-01-28 | $780–810 (25%) · $860–890 (25%) |
-| [GOOGL](weeks/2026-12-03/reports/GOOGL.md) | 🔵 Hold | Up (moderate, 3 years) | No buy | $266–280 (50%) · $250–262 (25%) · $232–245 (25%) | $345–360 (25%) · $380–395 (25%) |
-| [COST](weeks/2026-12-03/reports/COST.md) | 🔵 Hold | Up (strong, 3 years) | Buy 40% | $1085–1100 (40%) · $1035–1050 (35%, bought anyway if not reached by 2026-12-14) · $975–995 (25%, bought anyway if not reached by 2027-03-08) | $1240–1270 |
-| [MCD](weeks/2026-12-03/reports/MCD.md) | 🔵 Hold | Up (moderate, 3 years) | No buy | $272–278 (35%) · $255–261 (30%) · $238–246 (35%, bought anyway if not reached by 2027-02-26) | $290–296 (30%) · $306–314 (30%) |
-| [CRWV](weeks/2026-12-03/reports/CRWV.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 100% | $50–58 | None |
-| [INTC](weeks/2026-12-03/reports/INTC.md) | 🟡 Wait | Up (moderate, 3 years) | No buy | $54–57 (50%) · $47–50 (30%) | None |
-| [COIN](weeks/2026-12-03/reports/COIN.md) | 🟡 Wait | Flat (weak, 3 years) | No buy | $82–89 (50%) · $66–74 (25%) | None |
-| [HOOD](weeks/2026-12-03/reports/HOOD.md) | 🟡 Wait | Up (moderate, 3 years) | No buy | $67.5–80 (40%) · $63–67 (30%) · $55–59 (30%) | $96–100 (25%) · $108–114 (25%) |
-| [TSLA](weeks/2026-12-03/reports/TSLA.md) | 🟡 Wait | Up (weak, 3 years) | No buy | $335–350 (30%) · $290–315 (35%) | $445–480 (30%) · $481–540 (30%) |
-| [KO](weeks/2026-12-03/reports/KO.md) | 🟡 Wait | Up (moderate, 3 years) | No buy | $92–93.5 (40%) · $89–91 (30%) | $110–114 |
-| [ANT](weeks/2026-12-03/reports/ANT.md) | 🔴 Reduce | Up (moderate, 3 years) | No buy, sell 70% | $84–90 | $115–125 (70%) · $140–155 (30%) |
+| [UBER](weeks/2026-12-17/reports/UBER.md) | 🟢 Strong buy | Up (moderate, 3 years) | Buy 70% | $57.5–59.5 (70%) · $51.5–54 (30%, bought anyway if not reached by 2027-02-19) | $82–86 |
+| [SOFI](weeks/2026-12-17/reports/SOFI.md) | 🟢 Strong buy | Up (moderate, 3 years) | Buy 80% | $12.2–12.8 (80%) · $10–10.7 (12%) | None |
+| [NFLX](weeks/2026-12-17/reports/NFLX.md) | 🟢 Strong buy | Up (moderate, 3 years) | Buy 25% | $61–62.2 (25%) · $59–60.5 (30%) · $51.5–58.9 (25%, in force from 2027-01-22, bought anyway if not reached by 2027-01-26) · $47.5–51 (20%, bought anyway if not reached by 2027-04-23) | $88–95 |
+| [CRM](weeks/2026-12-17/reports/CRM.md) | 🟢 Strong buy | Up (moderate, 3 years) | Buy 60% | $152–162 (60%) · $136–146 (40%, bought anyway if not reached by 2027-02-26) | $230–245 (25%) · $265–285 (25%) |
+| [WDC](weeks/2026-12-17/reports/WDC.md) | 🔵 Hold | Up (moderate, 3 years) | No buy | $285–300 (30%) · $250–265 (35%) · $215–235 (35%) | $380–400 (15%) · $600–640 (25%) |
+| [WELL](weeks/2026-12-17/reports/WELL.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 60% | $250–256 (60%) · $236–241 (20%) · $220–226 (20%) | $288–296 |
+| [VST](weeks/2026-12-17/reports/VST.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 50% | $129–136 (50%) · $119–124 (25%, bought anyway if not reached by 2027-01-22) · $110–115 (25%, bought anyway if not reached by 2027-02-26) | None |
+| [PLTR](weeks/2026-12-17/reports/PLTR.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 50% | $186–196 (50%) · $160–170 (25%) | $240–255 |
+| [ORCL](weeks/2026-12-17/reports/ORCL.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 90% | $114–120 (90%) · $98–104 (10%) | $160–170 (25%) · $180–190 (25%) |
+| [UNH](weeks/2026-12-17/reports/UNH.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 70% | $340–352 (70%) · $314–326 (15%) · 15% bought at the opening price on 2027-02-12 | $495–515 (25%) · $530–550 (25%) |
+| [GOOGL](weeks/2026-12-17/reports/GOOGL.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 50% | $266–280 (50%) · $250–262 (25%) · $232–245 (25%) | $345–360 (25%) · $380–395 (25%) |
+| [AMZN](weeks/2026-12-17/reports/AMZN.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 85% | $250–262 (85%) · $224–232 (15%, bought anyway if not reached by 2027-02-19) | None |
+| [ABBV](weeks/2026-12-17/reports/ABBV.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 67% | $280–292 (67%) · $262–272 (33%, bought anyway if not reached by 2027-01-13) | None |
+| [DAL](weeks/2026-12-17/reports/DAL.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 100% | $78–81 | $101–105 |
+| [META](weeks/2026-12-17/reports/META.md) | 🔵 Hold | Up (moderate, 3 years) | No buy | $605–625 (40%) · $520–545 (30%) · 30% bought at the opening price on 2027-01-28 | $780–810 (25%) · $860–890 (25%) |
+| [BKNG](weeks/2026-12-17/reports/BKNG.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 50% | $145–152 (50%) · $132–140 (25%, bought anyway if not reached by 2027-02-25) · $120–131 (25%, in force from 2027-02-25, bought anyway if not reached by 2027-03-31) | $240–260 |
+| [CRCL](weeks/2026-12-17/reports/CRCL.md) | 🔵 Hold | Flat (weak, 3 years) | Buy 50% | $43–45 (50%) · $35–38 (25%, bought anyway if not reached by 2027-03-05) · $29–32 (25%) | $62–66 (35%) · $72–76 (35%) · $84–90 (30%) |
+| [COST](weeks/2026-12-17/reports/COST.md) | 🔵 Hold | Up (strong, 3 years) | Buy 50% | $1010–1030 (50%) · $965–985 (30%) · $900–920 (20%, bought anyway if not reached by 2027-03-08) | $1240–1270 |
+| [JPM](weeks/2026-12-17/reports/JPM.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 60% | $296–306 (60%) · $266–278 (40%, bought anyway if not reached by 2027-04-30) | $370–390 (30%) · $391–415 (30%) |
+| [DUK](weeks/2026-12-17/reports/DUK.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 67% | $124–126 (67%) · $119–122 (33%, bought anyway if not reached by 2027-02-09) | $142–146 |
+| [MCD](weeks/2026-12-17/reports/MCD.md) | 🔵 Hold | Up (moderate, 3 years) | No buy | $272–278 (35%) · $255–261 (30%) · $238–246 (35%, bought anyway if not reached by 2027-02-26) | $290–296 (30%) · $306–314 (30%) |
+| [UNP](weeks/2026-12-17/reports/UNP.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 60% | $274–281 (60%) · $258–266 (40%, bought anyway if not reached by 2027-01-27) | $345–360 |
+| [IBM](weeks/2026-12-17/reports/IBM.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 30% | $264–272 (30%) · $238–248 (35%) · $205–218 (35%) | $285–295 (25%) · $305–315 (25%) |
+| [BRK-B](weeks/2026-12-17/reports/BRK-B.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 67% | $555–575 (67%) · $520–535 (33%, bought anyway if not reached by 2027-03-01) | None |
+| [VZ](weeks/2026-12-17/reports/VZ.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 70% | $48–48.7 (70%) · $45.6–46.3 (15%, bought anyway if not reached by 2027-02-26) · $43.6–44.3 (15%) | $52–53 |
+| [CB](weeks/2026-12-17/reports/CB.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 75% | $348–358 (75%) · $330–340 (25%) | $398–410 (30%) · $425–440 (30%) |
+| [KMI](weeks/2026-12-17/reports/KMI.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 60% | $31.2–32.2 (60%) · $29.8–30.6 (20%, bought anyway if not reached by 2027-01-22) · $28.6–29.4 (20%) | $37.5–39 (25%) · $40–41.5 (25%) |
+| [XOM](weeks/2026-12-17/reports/XOM.md) | 🔵 Hold | Flat (moderate, 3 years) | Buy 66% | $148–155 (66%) · $136–142 (34%, bought anyway if not reached by 2027-02-01) | $184–190 (25%) · $200–208 (25%) |
+| [CRWV](weeks/2026-12-17/reports/CRWV.md) | 🔵 Hold | Up (moderate, 3 years) | Buy 60% | $46–52 (60%) · $38–42 (40%, bought anyway if not reached by 2027-02-26) | $68–75 |
+| [INTC](weeks/2026-12-17/reports/INTC.md) | 🟡 Wait | Up (moderate, 3 years) | No buy | $52–55 (50%) · $45–49 (30%) | None |
+| [HOOD](weeks/2026-12-17/reports/HOOD.md) | 🟡 Wait | Up (moderate, 3 years) | No buy | $67.5–80 (40%) · $63–67 (30%) · $55–59 (30%) | $96–100 (25%) · $108–114 (25%) |
+| [TSLA](weeks/2026-12-17/reports/TSLA.md) | 🟡 Wait | Up (weak, 3 years) | No buy | $335–350 (30%) · $290–315 (35%) | $430–460 (30%) · $461–520 (30%) |
+| [KO](weeks/2026-12-17/reports/KO.md) | 🟡 Wait | Up (moderate, 3 years) | No buy | $89–91 (70%) · $84–86 (30%) | $99–101 (20%) · $110–114 (20%) |
+| [COIN](weeks/2026-12-17/reports/COIN.md) | 🔴 Reduce | Flat (weak, 3 years) | No buy, sell 50% | $64–72 (25%) · $52–58 (25%) | $85–90 (50%) · $104–112 (25%) |
+| [ANT](weeks/2026-12-17/reports/ANT.md) | 🔴 Reduce | Up (moderate, 3 years) | No buy, sell 70% | $84–90 (30%) · $70–76 (30%) | $115–125 (70%) · $140–155 (30%) |
 
 - ANT: Claude, the model that writes these analyses, is developed by this company: a conflict of interest. The analysis cites only public filings and data; read it as one party's view and check it yourself.
 <!-- latest-week:end -->
@@ -200,30 +211,30 @@ sizes — come from data. The Python side makes no model calls.
 redefined in November 2026.
 
 <!-- record:start -->
-As the [2026-12-03 batch page](weeks/2026-12-03/batch.zh.txt) (Chinese) states it:
+As the [2026-12-17 batch page](weeks/2026-12-17/batch.zh.txt) (Chinese) states it:
 
-Every call since 2026-10-15 (for one company on one day, the last submitted), from the close on the day it was priced to the close on 2026-12-03: the stock's total return less the S&P 500 fund's (SPY) over the same days. SPY itself returned -4.2% from 2026-10-15 to 2026-12-03.
+Every call since 2026-10-15 (for one company on one day, the last submitted), from the close on the day it was priced to the close on 2026-12-17: the stock's total return less the S&P 500 fund's (SPY) over the same days. SPY itself returned -6.8% from 2026-10-15 to 2026-12-17.
 
 Submitted under the current meanings (the long-term trend written first):
 
 | Verdict | Calls (companies) | Beat SPY | Median against SPY, points |
 | --- | --- | --- | --- |
-| Strong buy | 9 (5) | 2 | -2.1 |
-| Hold | 102 (37) | 51 | +0.0 |
-| Wait | 15 (7) | 5 | -2.1 |
-| Reduce | 2 (1) | 0 | -19.0 |
+| Strong buy | 15 (7) | 5 | -3.3 |
+| Hold | 119 (37) | 69 | +2.1 |
+| Wait | 20 (8) | 6 | -3.0 |
+| Reduce | 3 (2) | 1 | -17.4 |
 
 All meanings together:
 
 | Verdict | Calls (companies) | Beat SPY | Median against SPY, points |
 | --- | --- | --- | --- |
-| Strong buy | 19 (7) | 4 | -3.9 |
-| Buy (old word) | 45 (18) | 27 | +3.7 |
-| Hold | 188 (40) | 94 | +0.1 |
-| Wait | 19 (9) | 7 | -2.1 |
-| Reduce | 9 (2) | 0 | -38.0 |
+| Strong buy | 25 (9) | 13 | +1.5 |
+| Buy (old word) | 45 (18) | 28 | +5.7 |
+| Hold | 205 (40) | 116 | +1.8 |
+| Wait | 24 (10) | 8 | -3.0 |
+| Reduce | 10 (3) | 1 | -33.9 |
 
-"Wait" and "Reduce" say not to buy now, or to sell: they were right when the stock did not beat SPY. The window is still short (34 trading days at most), and several calls on one company count as several.
+"Wait" and "Reduce" say not to buy now, or to sell: they were right when the stock did not beat SPY. The window is still short (44 trading days at most), and several calls on one company count as several.
 <!-- record:end -->
 
 **Blind tests on past dates** — anchored after the model's knowledge cutoff, using only what was available then:
