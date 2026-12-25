@@ -1,0 +1,949 @@
+{
+ "date": "2026-12-24",
+ "since": "2026-12-24",
+ "rows": [
+  {
+   "ticker": "NVDA",
+   "as_of": "2026-12-24",
+   "word": "strong_buy",
+   "zh": {
+    "word": "先买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "按现价买",
+    "buy": "买到 $170.20 为止",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Buy first",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy at the day's price",
+    "buy": "Up to $170.20",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "VST",
+   "as_of": "2026-12-24",
+   "word": "strong_buy",
+   "zh": {
+    "word": "先买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "按现价买",
+    "buy": "买到 $173.34 为止",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Buy first",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy at the day's price",
+    "buy": "Up to $173.34",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "ORCL",
+   "as_of": "2026-12-24",
+   "word": "strong_buy",
+   "zh": {
+    "word": "先买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "按现价买",
+    "buy": "买到 $143.41 为止",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Buy first",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy at the day's price",
+    "buy": "Up to $143.41",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "UBER",
+   "as_of": "2026-12-24",
+   "word": "strong_buy",
+   "zh": {
+    "word": "先买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "按现价买",
+    "buy": "买到 $66.55 为止",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Buy first",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy at the day's price",
+    "buy": "Up to $66.55",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "WDC",
+   "as_of": "2026-12-24",
+   "word": "strong_buy",
+   "zh": {
+    "word": "先买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "按现价买",
+    "buy": "买到 $364.42 为止",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Buy first",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy at the day's price",
+    "buy": "Up to $364.42",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "SOFI",
+   "as_of": "2026-12-24",
+   "word": "strong_buy",
+   "zh": {
+    "word": "先买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "按现价买",
+    "buy": "买到 $15.45 为止",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Buy first",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy at the day's price",
+    "buy": "Up to $15.45",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "UNH",
+   "as_of": "2026-12-24",
+   "word": "strong_buy",
+   "zh": {
+    "word": "先买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "按现价买",
+    "buy": "买到 $420.42 为止",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Buy first",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy at the day's price",
+    "buy": "Up to $420.42",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "GOOGL",
+   "as_of": "2026-12-24",
+   "word": "strong_buy",
+   "zh": {
+    "word": "先买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "按现价买",
+    "buy": "买到 $325.48 为止",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Buy first",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy at the day's price",
+    "buy": "Up to $325.48",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "NFLX",
+   "as_of": "2026-12-24",
+   "word": "strong_buy",
+   "zh": {
+    "word": "先买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "按现价买",
+    "buy": "买到 $77.78 为止",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Buy first",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "Buy at the day's price",
+    "buy": "Up to $77.78",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "LLY",
+   "as_of": "2026-12-24",
+   "word": "strong_buy",
+   "zh": {
+    "word": "先买",
+    "order": null,
+    "trend": "向上（强，3 年）",
+    "today": "按现价买",
+    "buy": "买到 $1,488.87 为止",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Buy first",
+    "order": null,
+    "trend": "Up (strong, 3 years)",
+    "today": "Buy at the day's price",
+    "buy": "Up to $1,488.87",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "MU",
+   "as_of": "2026-12-24",
+   "word": "hold",
+   "zh": {
+    "word": "有就留着",
+    "order": null,
+    "trend": "向上（弱，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Keep",
+    "order": null,
+    "trend": "Up (weak, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "AVGO",
+   "as_of": "2026-12-24",
+   "word": "hold",
+   "zh": {
+    "word": "有就留着",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Keep",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "MSFT",
+   "as_of": "2026-12-24",
+   "word": "hold",
+   "zh": {
+    "word": "有就留着",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Keep",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "PLTR",
+   "as_of": "2026-12-24",
+   "word": "hold",
+   "zh": {
+    "word": "有就留着",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Keep",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "AMZN",
+   "as_of": "2026-12-24",
+   "word": "hold",
+   "zh": {
+    "word": "有就留着",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Keep",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "AMD",
+   "as_of": "2026-12-24",
+   "word": "hold",
+   "zh": {
+    "word": "有就留着",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Keep",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "ABBV",
+   "as_of": "2026-12-24",
+   "word": "hold",
+   "zh": {
+    "word": "有就留着",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Keep",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "COST",
+   "as_of": "2026-12-24",
+   "word": "hold",
+   "zh": {
+    "word": "有就留着",
+    "order": null,
+    "trend": "向上（强，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Keep",
+    "order": null,
+    "trend": "Up (strong, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "CRM",
+   "as_of": "2026-12-24",
+   "word": "hold",
+   "zh": {
+    "word": "有就留着",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Keep",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "DAL",
+   "as_of": "2026-12-24",
+   "word": "hold",
+   "zh": {
+    "word": "有就留着",
+    "order": null,
+    "trend": "向上（弱，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Keep",
+    "order": null,
+    "trend": "Up (weak, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "CRWV",
+   "as_of": "2026-12-24",
+   "word": "hold",
+   "zh": {
+    "word": "有就留着",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Keep",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "IBM",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "JPM",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "VZ",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "HOOD",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "MCD",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "CB",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "DUK",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "BRK-B",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "UNP",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "XOM",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "持平（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Flat (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "KMI",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "KO",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "COIN",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "持平（弱，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Flat (weak, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "INTC",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "WELL",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "CRCL",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "持平（弱，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Flat (weak, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "TSLA",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（弱，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (weak, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "ANT",
+   "as_of": "2026-12-24",
+   "word": "wait",
+   "zh": {
+    "word": "先不买",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "不买",
+    "buy": "没有",
+    "sell": "没有",
+    "disclosure": "写这些分析的模型 Claude 是这家公司开发的，存在利益冲突。分析只引用公开文件和数据，请当作一方的看法，自己核对。"
+   },
+   "en": {
+    "word": "Not now",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "No buy",
+    "buy": "None",
+    "sell": "None",
+    "disclosure": "Claude, the model that writes these analyses, is developed by this company: a conflict of interest. The analysis cites only public filings and data; read it as one party's view and check it yourself."
+   }
+  },
+  {
+   "ticker": "BKNG",
+   "as_of": "2026-12-24",
+   "word": "consider_reducing",
+   "zh": {
+    "word": "减仓",
+    "order": null,
+    "trend": "向上（中等，3 年）",
+    "today": "卖",
+    "buy": "没有",
+    "sell": "按当天价卖",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Reduce",
+    "order": null,
+    "trend": "Up (moderate, 3 years)",
+    "today": "Sell",
+    "buy": "None",
+    "sell": "At the day's price",
+    "disclosure": null
+   }
+  },
+  {
+   "ticker": "META",
+   "as_of": "2026-12-24",
+   "word": "consider_reducing",
+   "zh": {
+    "word": "减仓",
+    "order": null,
+    "trend": "向上（弱，3 年）",
+    "today": "卖",
+    "buy": "没有",
+    "sell": "按当天价卖",
+    "disclosure": null
+   },
+   "en": {
+    "word": "Reduce",
+    "order": null,
+    "trend": "Up (weak, 3 years)",
+    "today": "Sell",
+    "buy": "None",
+    "sell": "At the day's price",
+    "disclosure": null
+   }
+  }
+ ]
+}
