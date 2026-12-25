@@ -137,8 +137,16 @@ Weeks before 2026-12-24 use the earlier words (strong buy, hold, wait, reduce) w
 
 **Inside a report** (click a ticker)
 
-- From 2026-12-24: the call, why, what would overturn the view, and the key evidence with its sources. How the companies are scored is not published.
-- Earlier weeks carry the full reports as written then.
+- The first four lines carry the whole conclusion: what to do today; whether it is a good business (two odds — that
+  earnings per share in two years are no lower than now, and that two-year growth beats the median large company's);
+  the price (the P/E, how many large companies like it did it in the past, and its place among the companies tracked);
+  and what the price has not taken in.
+- *How the odds were reached* takes them step by step: what was added, what was taken off, and why.
+- Beside the buy price: the valuation there, and a simple rule that sets prices from volatility alone, for comparison.
+  Before 2026-12-24 there were several rungs, each with how often the stock had reached that price before and how much
+  further it usually fell. These are history, not forecasts.
+- **Dated predictions** are settled by the next run before it says anything new.
+- **What would change the view** and **What to check next time** are kept for the next run, and for readers to check.
 
 **Terms** — *consensus*: the average of analysts' earnings forecasts. *P/E*: price divided by earnings per share.
 *One-off items*: gains or costs that will not recur; "clean" earnings exclude them. *Beat the market*: rise more than
@@ -196,7 +204,7 @@ sizes — come from data. The Python side makes no model calls.
 - **Grounded.** Numbers come from filings and named sources, and the reasoning sits next to the evidence it rests on.
 - **Has a memory, and answers for it.** Each run settles the last run's dated predictions before saying anything new.
 - **Corrects itself.** Each week, every tool problem an agent reports becomes a checked fix.
-- **Transparent.** Every call is published when it is made and never edited, so calls cannot be picked after the fact. From 2026-12-24 the public reports are summaries without the scoring.
+- **Transparent.** Every call is published as written and never edited, so calls cannot be picked after the fact.
 
 ### Where it falls short
 
@@ -271,7 +279,8 @@ LICENSE                               CC BY-NC 4.0
 weeks/<date>/README.md                that week's table
 weeks/<date>/reports/<ticker>.md      each company's report, English
 weeks/<date>/reports/zh/<ticker>.md   each company's report, Chinese original (the record)
-weeks/<date>/batch.zh.txt             the record so far (Chinese); before 2026-12-24 the whole batch page
+weeks/<date>/batch.zh.txt             the batch page (Chinese): every call, the record so far, the weekly
+                                      review of the buy ranges
 weeks/<date>/week.json                the data behind the table
 ```
 

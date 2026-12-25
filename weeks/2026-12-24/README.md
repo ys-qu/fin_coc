@@ -2,7 +2,7 @@
 
 41 companies · 🟢 Buy first 10 · 🔵 Keep 11 · 🟡 Not now 18 · 🔴 Reduce 2
 
-The calls as made on the day; never edited. Not investment advice. Click a ticker for its summary; the Chinese originals are in [reports/zh/](reports/zh/), and the record so far is in [batch.zh.txt](batch.zh.txt). How the companies are scored is not published. How to read the table: see the [main page](../../README.md#this-weeks-calls).
+The calls as made on the day; never edited. Not investment advice. Click a ticker for the full report; the Chinese originals are in [reports/zh/](reports/zh/), and the batch page is [batch.zh.txt](batch.zh.txt). How to read the table: see the [main page](../../README.md#this-weeks-calls).
 
 | Company | Verdict | Long-term trend | Today (new money) | Buy ladder | Sell ladder (holders) |
 | --- | --- | --- | --- | --- | --- |
@@ -49,3 +49,5 @@ The calls as made on the day; never edited. Not investment advice. Click a ticke
 | [META](reports/META.md) | 🔴 Reduce | Up (weak, 3 years) | Sell | None | At the day's price |
 
 - ANT: Claude, the model that writes these analyses, is developed by this company: a conflict of interest. The analysis cites only public filings and data; read it as one party's view and check it yourself.
+
+For NVDA, VST, SOFI and LLY the top price in this table is lower than in the report: the companies were put in order once more after those reports were filed, and the table is the later one.
