@@ -111,6 +111,8 @@ Where each one stands today is under [Strengths and weaknesses](#strengths-and-w
 | [META](weeks/2026-12-24/reports/META.md) | 🔴 Reduce | Up (weak, 3 years) | Sell | None | At the day's price |
 
 - ANT: Claude, the model that writes these analyses, is developed by this company: a conflict of interest. The analysis cites only public filings and data; read it as one party's view and check it yourself.
+
+For NVDA, VST, SOFI and LLY the top price in this table is lower than in the report: the companies were put in order once more after those reports were filed, and the table is the later one.
 <!-- latest-week:end -->
 
 <details>

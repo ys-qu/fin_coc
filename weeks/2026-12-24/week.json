@@ -945,5 +945,9 @@
     "disclosure": null
    }
   }
- ]
+ ],
+ "note": {
+  "en": "For NVDA, VST, SOFI and LLY the top price in this table is lower than in the report: the companies were put in order once more after those reports were filed, and the table is the later one.",
+  "zh": "NVDA、VST、SOFI、LLY 这四家，表里的最高买入价比报告里低：报告提交以后又排了一次，以表为准。"
+ }
 }
